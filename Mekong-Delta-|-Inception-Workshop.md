@@ -70,7 +70,7 @@ _Find better location / ordering for this section / page_
 
 # Coastal Modeling: An Introduction to Serious Gaming
 
-<p align="center">
+<p align="left">
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="350">
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="350">
 </p>
