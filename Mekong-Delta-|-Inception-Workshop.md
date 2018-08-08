@@ -1,23 +1,45 @@
 ## Introduction
-Add introductory information / material on:
-* Tangible Landscape system equipment
+_Add introductory information / material on:_
+* Inception workshop overview:
+  * The purpose of this Inception Workshop session, held in Vietnam, is to socialize the concept of using an open-source tangible geospatial interface powered by GRASS GIS--[Tangible Landscape](http://tangible-landscape.github.io/).
+  * We will us an example from settings similar to that of the Mekong Delta (e.g. Mississippi delta) to highlight issues of storm surge, sea level rise, flooding, land loss, saltwater intrusion, and upstream-downstream interactions.
+  * By participating in this workshop, you will learn how to: 
+    1. Use GRASS GIS
+    2. Write Python scripts for geospatial analysis and modeling
+    3. Set up the open-source Tangible Landscape equipment
+    4. Design and develop relevant environmental scenarios for tangible interaction and spatial decision making
+  * The skills and knowledge you learn during this workshop will be applied later on to develop an application of Tangible Landscape for the Mekong Delta to illustrate key issues and options.
 * GRASS GIS
 * Python scripting 
+* Tangible Landscape system equipment
 * Scenario / tangible interaction development
 
 ## GRASS GIS
+### Introduction
+_Overview text here._
+
 ### Software
 [GRASS GIS](https://grass.osgeo.org)
 
 ### Data
 Download the [complete North Carolina sample dataset](https://grass.osgeo.org/sampledata/north_carolina/nc_spm_08_grass7.zip)
+_Update this data to reflect any changes / additions made to activities_
 
-### Introduction
+### Setup
 You need to create a GRASS database we will use for the tutorial. Please download the [sample dataset](https://grass.osgeo.org/sampledata/north_carolina/nc_spm_08_grass7.zip) for the workshop, noting where the files are located on your local directory. 
 
 Now, create a directory named _grassdata_ (the GRASS database) in your home folder (or Documents), unzip the downloaded data into this directory. You should now have a Location _nc_spm_08_grass7_ in _grassdata_. Start GRASS GIS in Mapset _user1_.
 
 ## Tangible Landscape
+### Introduction
+Tangible Landscape is an open-source disruptive technology that links a physical landscape model with a
+geographic information system (GIS) and 3D modeling platform through a real-time cycle of interaction, 3D scanning, geospatial computation, and 3D rendering. This easy-to-use 3D tool, enables rapid design and scenarios testing for people with different backgrounds and computer knowledge, and support for decision-making.
+
+Tangible Landscape has been used for a variety of applications supported by the extensive set
+of geospatial analysis and modeling tools. With this technology, modeled to the Mekong Delta
+context, technical specialists and researchers from a range of relevant sectors, as well as provincial level counterparts, and communities can collaboratively explore design alternatives in land and water use through an iterative process of intuitive ideation, geo-computational analysis, realistic rendering, and critical analysis.
+_Edit TL overview text_
+
 ### Setting up the Tangible Landscape system & equipment:
 * [[Parts]]
 * [[Setup]]
@@ -40,17 +62,11 @@ Now, create a directory named _grassdata_ (the GRASS database) in your home fold
 
 ### Making models:
 * [[Model making]]
-
-### Notes for specific setups:
-* [[Coastal game]]
-* [[GAPS]]
-
-### Historical pages:
-* [[Technical notes]]
+_Find better location / ordering for this section / page_
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-# Participatory Design Studio: Serious Gaming
+# Coastal Modeling: An Introduction to Serious Gaming
 
 <p align="center">
 <img src="images/sculpting_4.jpg" height="350">
@@ -58,9 +74,7 @@ Now, create a directory named _grassdata_ (the GRASS database) in your home fold
 </p>
 
 **Course description**
-In this studio you will design and develop serious games that explore the challenges of coastal change
-for the town of Jean Lafitte in Jefferson Parish, Louisiana. These games will use [Tangible Landscape](http://tangible-landscape.github.io/) - a tangible interface for GIS - to model, simulate, and visualize alternative future scenarios. The games will address the impact of coastal change - of storm surge, flooding, erosion, and land-loss - on Jean Lafitte. The games will explore how methods for defense or adaptation
-such as evacuation, levee construction, elevated buildings, floating buildings, and bioretention wetlands perform in simulated storms. You will  run a serious gaming workshop for the community in Jean Lafitte and another for the LSU College of Art and Design.
+In this section of the workshop you will design and develop serious games that explore the challenges of coastal change for the town of Jean Lafitte in Jefferson Parish, Louisiana. These games will use Tangible Landscape to model, simulate, and visualize alternative future scenarios. The games will address the impact of coastal change - of storm surge, flooding, erosion, and land-loss - on Jean Lafitte and help you explore how methods for defense or adaptation such as evacuation, levee construction, elevated buildings, floating buildings, and bioretention wetlands perform in simulated storms. 
 
 **Syllabus** | [Spring 2018](syllabus-2018.pdf)
 
