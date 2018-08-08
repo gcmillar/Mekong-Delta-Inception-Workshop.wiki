@@ -73,20 +73,33 @@ _Find better location / ordering for this section / page_
 
 ## Introduction to Serious Gaming
 
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="250">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="250">
+<p align="left">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="400px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="400px">
+</p>
+
+**Description**
+_Explain serious gaming here_
 
 ### Structured Tasks for Learning Hydrology & Ecological Design
+
 **1. Water Flow | Drain**
+
 As a landscape contractor you are assigned to find appropriate sites for constructing several villas across a mountainous territory. Two criteria should be met when locating the villas:
    1. They should be placed on the highest location possible to benefit from the overviews.
    2. The water runoff from the villa’s roof should be directed to the designated treatment ponds located on the foothills.
-If the villa is placed strategically, the runoff can flow into the ponds using the landscape’s natural topography. The objective of this task is to locate the villa on the highest location from which water can naturally drain into the treatment ponds.
-You can place each villa, using the wooden markers. The blue circle indicates the location of the treatment pond. As soon as you place the marker, a blue line will emerge, indicating the water flow path, so you will if the released water drains into the pond or not. Remember, the higher you place the villa, the higher the score you will see. The elevation contours and colors can guide you to find the right place. Once you are satisfied with the location, remove your hands and push the yellow button to see the correct answer indicated as a green circle and to proceed to placing the next villa. There are 7 villas in total. Let’s see how many of them you can build in 10 minutes.
+If the villa is placed strategically, the runoff can flow into the ponds using the landscape’s natural topography. 
+
+The main objective of this task is to locate the villa on the highest location from which water can naturally drain into the treatment ponds.
+
+You can place each villa, using the wooden markers. The blue circle indicates the location of the treatment pond. As soon as you place the marker, a blue line will emerge, indicating the water flow path, so you will if the released water drains into the pond or not. Remember, the higher you place the villa, the higher the score you will see. The elevation contours and colors can guide you to find the right place. 
+
+Once you are satisfied with the location, remove your hands and push the yellow button to see the correct answer indicated as a green circle and to proceed to placing the next villa. There are 7 villas in total. Let’s see how many of them you can build in 10 minutes.
 
 *The water flow path is simulated using the module r.drain (drain direction) 
 
 **2. Ponding**
+
 You will be given a limited amount of sand to build a damn on a stream to impound the maximum volume of water. You may use your hands or a sculpting knife to make dams or depressions in the landscape. The surface water area and impounded water volume will be projected as a changing bar chart next to the model.
    1. Best solution
       * Large volume of water is retained
@@ -95,7 +108,11 @@ You will be given a limited amount of sand to build a damn on a stream to impoun
    3. Bad solution
       * Small volume of water is retained
 
-*The ponding is simulated using the module r.fill.dir [37] and projected on the model.
+_Note. The ponding is simulated using the module r.fill.dir and projected on the model._
+
+**3. Planting for Ecological Design**
+
+_Need material on this_
 
 
 ### Coastal Modeling: A Serious Game for Coastal Inundation
@@ -147,12 +164,9 @@ In this section of the workshop you will design and develop serious games that e
 * [NOAA Digital Coast Sea Level Rise Viewer](https://coast.noaa.gov/digitalcoast/tools/slr)
 
 **Study area** | Jean Lafitte, Jefferson Parish, Louisiana
-<p align="center">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/jean_lafitte_south_elevation_2013.png" height="900">
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/flooding_50cm.png" height="900">
+<p align="left">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/jean_lafitte_south_elevation_2013.png" height="450px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/flooding_50cm.png" height="450px">
 </p>
 
 ## License
