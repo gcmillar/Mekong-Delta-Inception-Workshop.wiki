@@ -1,3 +1,6 @@
+## Overview
+_Bulleted overview list_
+
 ## Introduction
 _Add introductory information / material on:_
 * Inception workshop overview:
@@ -68,12 +71,35 @@ _Find better location / ordering for this section / page_
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-# Coastal Modeling: An Introduction to Serious Gaming
+## Introduction to Serious Gaming
 
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="250">
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="250">
 
-**Course description**
+### Structured Tasks for Learning Hydrology & Ecological Design
+**1. Water Flow | Drain**
+As a landscape contractor you are assigned to find appropriate sites for constructing several villas across a mountainous territory. Two criteria should be met when locating the villas:
+   1. They should be placed on the highest location possible to benefit from the overviews.
+   2. The water runoff from the villa’s roof should be directed to the designated treatment ponds located on the foothills.
+If the villa is placed strategically, the runoff can flow into the ponds using the landscape’s natural topography. The objective of this task is to locate the villa on the highest location from which water can naturally drain into the treatment ponds.
+You can place each villa, using the wooden markers. The blue circle indicates the location of the treatment pond. As soon as you place the marker, a blue line will emerge, indicating the water flow path, so you will if the released water drains into the pond or not. Remember, the higher you place the villa, the higher the score you will see. The elevation contours and colors can guide you to find the right place. Once you are satisfied with the location, remove your hands and push the yellow button to see the correct answer indicated as a green circle and to proceed to placing the next villa. There are 7 villas in total. Let’s see how many of them you can build in 10 minutes.
+
+*The water flow path is simulated using the module r.drain (drain direction) 
+
+**2. Ponding**
+You will be given a limited amount of sand to build a damn on a stream to impound the maximum volume of water. You may use your hands or a sculpting knife to make dams or depressions in the landscape. The surface water area and impounded water volume will be projected as a changing bar chart next to the model.
+   1. Best solution
+      * Large volume of water is retained
+   2. Good solution
+      * Medium volume of water is retained
+   3. Bad solution
+      * Small volume of water is retained
+
+*The ponding is simulated using the module r.fill.dir [37] and projected on the model.
+
+
+### Coastal Modeling: A Serious Game for Coastal Inundation
+**Description**
 In this section of the workshop you will design and develop serious games that explore the challenges of coastal change for the town of Jean Lafitte in Jefferson Parish, Louisiana. These games will use Tangible Landscape to model, simulate, and visualize alternative future scenarios. The games will address the impact of coastal change - of storm surge, flooding, erosion, and land-loss - on Jean Lafitte and help you explore how methods for defense or adaptation such as evacuation, levee construction, elevated buildings, floating buildings, and bioretention wetlands perform in simulated storms. 
 
 **Syllabus** | [Spring 2018](syllabus-2018.pdf)
@@ -122,11 +148,11 @@ In this section of the workshop you will design and develop serious games that e
 
 **Study area** | Jean Lafitte, Jefferson Parish, Louisiana
 <p align="center">
-<img src="images/jean_lafitte_elevation_2013.png" height="900">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/jean_lafitte_south_elevation_2013.png" height="900">
 </p>
 
 <p align="center">
-<img src="images/flooding_50cm.png" height="900">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/flooding_50cm.png" height="900">
 </p>
 
 ## License
