@@ -89,6 +89,12 @@ _Explain serious gaming here_
 
 **1. Water Flow | Drain**
 
+<p align="left">
+<video data-autoplay class="stretch" controls muted loop>
+  <source src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/drain.mp4" type="video/mp4">
+</video>
+</p>
+
 As a landscape contractor you are assigned to find appropriate sites for constructing several villas across a mountainous territory. Two criteria should be met when locating the villas:
    1. They should be placed on the highest location possible to benefit from the overviews.
    2. The water runoff from the villa’s roof should be directed to the designated treatment ponds located on the foothills.
@@ -103,6 +109,12 @@ Once you are satisfied with the location, remove your hands and push the yellow 
 *The water flow path is simulated using the module r.drain (drain direction) 
 
 **2. Ponding**
+
+<p align="left">
+<video data-autoplay class="stretch" controls muted loop>
+  <source src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/ponding_gif.mp4" type="video/mp4">
+</video>
+</p>
 
 You will be given a limited amount of sand to build a damn on a stream to impound the maximum volume of water. You may use your hands or a sculpting knife to make dams or depressions in the landscape. The surface water area and impounded water volume will be projected as a changing bar chart next to the model.
    1. Best solution
