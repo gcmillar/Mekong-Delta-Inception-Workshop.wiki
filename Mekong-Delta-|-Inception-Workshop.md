@@ -43,6 +43,10 @@ Tangible Landscape has been used for a variety of applications supported by the 
 of geospatial analysis and modeling tools. With this technology, modeled to the Mekong Delta
 context, technical specialists and researchers from a range of relevant sectors, as well as provincial level counterparts, and communities can collaboratively explore design alternatives in land and water use through an iterative process of intuitive ideation, geo-computational analysis, realistic rendering, and critical analysis.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/BHI_game_hunt.png" height="350px">
+</p>
+
 _Edit TL overview text_
 
 ### Setting up the Tangible Landscape system & equipment:
