@@ -23,6 +23,7 @@ _Overview text here._
 
 ### Data
 Download the [complete North Carolina sample dataset](https://grass.osgeo.org/sampledata/north_carolina/nc_spm_08_grass7.zip)
+
 _Update this data to reflect any changes / additions made to activities_
 
 ### Setup
@@ -38,6 +39,7 @@ geographic information system (GIS) and 3D modeling platform through a real-time
 Tangible Landscape has been used for a variety of applications supported by the extensive set
 of geospatial analysis and modeling tools. With this technology, modeled to the Mekong Delta
 context, technical specialists and researchers from a range of relevant sectors, as well as provincial level counterparts, and communities can collaboratively explore design alternatives in land and water use through an iterative process of intuitive ideation, geo-computational analysis, realistic rendering, and critical analysis.
+
 _Edit TL overview text_
 
 ### Setting up the Tangible Landscape system & equipment:
@@ -68,12 +70,9 @@ _Find better location / ordering for this section / page_
 
 # Coastal Modeling: An Introduction to Serious Gaming
 
-![](participatory-design-studio/images/sculpting_4.jpg)
-![](https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg)
-
 <p align="center">
-<img src="images/sculpting_4.jpg" height="350">
-<img src="images/specimen_planting_3.jpg" height="350">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="350">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="350">
 </p>
 
 **Course description**
