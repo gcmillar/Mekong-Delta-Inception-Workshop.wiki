@@ -74,8 +74,8 @@ _Find better location / ordering for this section / page_
 ## Introduction to Serious Gaming
 
 <p align="left">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="400px">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="400px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="350px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="350px">
 </p>
 
 **Description**
@@ -165,8 +165,8 @@ In this section of the workshop you will design and develop serious games that e
 
 **Study area** | Jean Lafitte, Jefferson Parish, Louisiana
 <p align="left">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/jean_lafitte_south_elevation_2013.png" height="450px">
-<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/flooding_50cm.png" height="450px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/jean_lafitte_south_elevation_2013.png" height="400px">
+<img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/flooding_50cm.png" height="400px">
 </p>
 
 ## License
