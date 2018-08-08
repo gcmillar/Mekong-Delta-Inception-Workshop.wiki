@@ -70,10 +70,8 @@ _Find better location / ordering for this section / page_
 
 # Coastal Modeling: An Introduction to Serious Gaming
 
-<p align="left">
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/sculpting_4.jpg" height="350">
 <img src="https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg" height="350">
-</p>
 
 **Course description**
 In this section of the workshop you will design and develop serious games that explore the challenges of coastal change for the town of Jean Lafitte in Jefferson Parish, Louisiana. These games will use Tangible Landscape to model, simulate, and visualize alternative future scenarios. The games will address the impact of coastal change - of storm surge, flooding, erosion, and land-loss - on Jean Lafitte and help you explore how methods for defense or adaptation such as evacuation, levee construction, elevated buildings, floating buildings, and bioretention wetlands perform in simulated storms. 
