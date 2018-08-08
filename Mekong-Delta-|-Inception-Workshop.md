@@ -68,6 +68,9 @@ _Find better location / ordering for this section / page_
 
 # Coastal Modeling: An Introduction to Serious Gaming
 
+![](participatory-design-studio/images/sculpting_4.jpg)
+![](https://raw.githubusercontent.com/gcmillar/participatory-design-studio/master/images/specimen_planting_3.jpg)
+
 <p align="center">
 <img src="images/sculpting_4.jpg" height="350">
 <img src="images/specimen_planting_3.jpg" height="350">
