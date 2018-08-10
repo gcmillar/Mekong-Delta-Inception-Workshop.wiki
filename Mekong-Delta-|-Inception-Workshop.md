@@ -6,11 +6,11 @@ _Add introductory information / material on:_
 * Inception workshop overview:
   * The purpose of this Inception Workshop session, held in Vietnam, is to socialize the concept of using an open-source tangible geospatial interface powered by GRASS GIS--[Tangible Landscape](http://tangible-landscape.github.io/).
   * We will use an example from settings similar to that of the Mekong Delta (e.g. Mississippi delta) to highlight issues of storm surge, sea level rise, flooding, land loss, saltwater intrusion, and upstream-downstream interactions.
-  * By participating in this workshop, you will learn how to: 
+  * By participating in this workshop, you will: 
     1. Use GRASS GIS
     2. Write Python scripts for geospatial analysis and modeling
     3. Set up the open-source Tangible Landscape equipment
-    4. Design and develop relevant environmental scenarios for tangible interaction and spatial decision making
+    4. Engage in relevant environmental games for tangible interaction and spatial decision making
   * The skills and knowledge you learn during this workshop will be applied later on to develop an application of Tangible Landscape for the Mekong Delta to illustrate key issues and options.
 * GRASS GIS
 * Python scripting 
