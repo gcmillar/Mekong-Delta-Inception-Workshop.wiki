@@ -5,7 +5,7 @@ _Bulleted overview list_
 _Add introductory information / material on:_
 * Inception workshop overview:
   * The purpose of this Inception Workshop session, held in Vietnam, is to socialize the concept of using an open-source tangible geospatial interface powered by GRASS GIS--[Tangible Landscape](http://tangible-landscape.github.io/).
-  * We will us an example from settings similar to that of the Mekong Delta (e.g. Mississippi delta) to highlight issues of storm surge, sea level rise, flooding, land loss, saltwater intrusion, and upstream-downstream interactions.
+  * We will use an example from settings similar to that of the Mekong Delta (e.g. Mississippi delta) to highlight issues of storm surge, sea level rise, flooding, land loss, saltwater intrusion, and upstream-downstream interactions.
   * By participating in this workshop, you will learn how to: 
     1. Use GRASS GIS
     2. Write Python scripts for geospatial analysis and modeling
@@ -131,7 +131,7 @@ _Note. The ponding is simulated using the module r.fill.dir and projected on the
 _Need material on this_
 
 
-### Coastal Modeling: A Serious Game for Coastal Inundation
+### Coastal Modeling: A Serious Game for Coastal Change
 **Description**
 In this section of the workshop you will design and develop serious games that explore the challenges of coastal change for the town of Jean Lafitte in Jefferson Parish, Louisiana. These games will use Tangible Landscape to model, simulate, and visualize alternative future scenarios. The games will address the impact of coastal change - of storm surge, flooding, erosion, and land-loss - on Jean Lafitte and help you explore how methods for defense or adaptation such as evacuation, levee construction, elevated buildings, floating buildings, and bioretention wetlands perform in simulated storms. 
 
