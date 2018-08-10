@@ -35,6 +35,7 @@ You need to create a GRASS database we will use for the tutorial. Please downloa
 Now, create a directory named _grassdata_ (the GRASS database) in your home folder (or Documents), unzip the downloaded data into this directory. You should now have a Location _nc_spm_08_grass7_ in _grassdata_. Start GRASS GIS in Mapset _user1_.
 
 ### Lessons / Assignments?
+. . . 
 
 ## Tangible Landscape
 ### Introduction
