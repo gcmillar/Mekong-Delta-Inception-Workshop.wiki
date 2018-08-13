@@ -1,5 +1,30 @@
-## Overview
+## Overview / Schedule
 _Bulleted overview list_
+* Day 1
+  * Introduction
+    * Welcome & intro to workshop
+  * Participatory planning
+    * Intro to study region
+    * Ideation
+    * Co-develop plans using Tangible Landscape
+  * Review
+    * Present participants' designs
+  * Discussion
+    * Discussion of planning process
+* Day 2
+  * Training sessions
+    * Intro to GRASS GIS
+    * Python for GRASS GIS
+    * Setting up Tangible Landscape
+    * Application development for Tangible Landscape
+* Day 3
+  * Design charrette
+    * Regional presentations
+    * Regional scoping and analysis
+    * Application design
+    * Interaction and experience design
+    * Application presentations
+    * Wrap-up discussion
 
 ## Introduction
 _Add introductory information / material on:_
