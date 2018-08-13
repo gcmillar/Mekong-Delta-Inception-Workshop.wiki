@@ -1,4 +1,8 @@
-## Overview / Schedule
+## Overview
+_Overview text on workshop here_
+
+## Schedule
+_Add links to each_
 * Day 1
   * Introduction
     * Welcome & intro to workshop
