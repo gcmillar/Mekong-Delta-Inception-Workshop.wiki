@@ -1,5 +1,4 @@
 ## Overview / Schedule
-_Bulleted overview list_
 * Day 1
   * Introduction
     * Welcome & intro to workshop
